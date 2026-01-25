@@ -1,0 +1,7 @@
+{
+  "exposure": 10,
+  "gain": 1.0,
+  "threshold": 245,
+  "min_area": 1,
+  "max_area": 500
+}

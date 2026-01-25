@@ -1,0 +1,19 @@
+{
+  "timestamp": "20260124_174438",
+  "threshold": 167,
+  "min_blob_area": 84,
+  "max_blob_area": 1657,
+  "exposure_us": 100,
+  "gain": 0.1,
+  "blobs_detected": 4,
+  "blob_intensities": [
+    242.0,
+    242.0,
+    241.0,
+    227.0
+  ],
+  "background_avg": 28.655253715703115,
+  "pass_criteria": {
+    "blobs_4": true,
+    "intensity_200": true,
+    "background_50": 
