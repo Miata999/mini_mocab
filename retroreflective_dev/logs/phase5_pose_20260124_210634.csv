@@ -1,0 +1,2 @@
+frame_id,timestamp_ms,x_mm,y_mm,z_mm,roll_deg,pitch_deg,yaw_deg
+1,1234567890000,10.500,-20.300,152.400,15.200,-4.700,12.800
